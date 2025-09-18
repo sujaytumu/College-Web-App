@@ -117,9 +117,9 @@ git push origin feature/your-feature
 
 ## 🌍 Contact
 
-**💻 Author: Ashwa**<br>
+
 📧 Email: sujaybabutumu@gmail.com<br>
-🐙 GitHub: [@aryan1921](https://github.com/sujaytumu)<br>
+🐙 GitHub: [@sujay](https://github.com/sujaytumu)<br>
 
 <p align="center">
   <b>Built with clarity for classrooms. 🎓</b>
