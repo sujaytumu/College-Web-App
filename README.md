@@ -118,8 +118,8 @@ git push origin feature/your-feature
 ## 🌍 Contact
 
 **💻 Author: Ashwa**<br>
-📧 Email: aryankaushik207@gmail.com<br>
-🐙 GitHub: [@aryan1921](https://github.com/aryan1921)<br>
+📧 Email: sujaybabutumu@gmail.com<br>
+🐙 GitHub: [@aryan1921](https://github.com/sujaytumu)<br>
 
 <p align="center">
   <b>Built with clarity for classrooms. 🎓</b>
